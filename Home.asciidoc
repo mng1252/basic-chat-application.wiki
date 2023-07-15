@@ -1,0 +1,6 @@
+# Basic Chat Application
+
+This is a basic client-server chat application that uses sockets to create a connection between the clients and server. 
+
+
+created 7/3/23 by mng48301
